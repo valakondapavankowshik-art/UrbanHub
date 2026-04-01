@@ -1,0 +1,98 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body.login-body {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Glass container */
+.login-container {
+    width: 320px;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Glass effect */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+/* Heading */
+.login-container h2 {
+    margin-bottom: 0.5rem;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(to right, #00f5ff, #00ff95);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
+}
+
+/* Input group */
+.input-group {
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    color: #ddd;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.6rem;
+    margin-top: 0.3rem;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* Placeholder color */
+.input-group input::placeholder {
+    color: #ccc;
+}
+
+/* Neon button */
+.btn-neon {
+    padding: 0.7rem;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00f5ff, #00ff95);
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.btn-neon:hover {
+    box-shadow: 0 0 15px #00f5ff, 0 0 25px #00ff95;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .login-container {
+        width: 90%;
+    }
+}
